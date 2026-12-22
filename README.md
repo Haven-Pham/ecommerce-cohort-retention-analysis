@@ -1,5 +1,7 @@
 # E-Commerce Customer Cohort, Retention and Profitability Analysis
 
+![Animated illustration: Customers, cohorts, profit](https://raw.githubusercontent.com/Haven-Pham/Haven-Pham/main/assets/scenes/ecommerce-cohort-retention-analysis.svg)
+
 [![Reproducibility check](https://github.com/Haven-Pham/ecommerce-cohort-retention-analysis/actions/workflows/ci.yml/badge.svg)](https://github.com/Haven-Pham/ecommerce-cohort-retention-analysis/actions/workflows/ci.yml)
 ![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB)
 ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
